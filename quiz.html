@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 
-<body style="padding: 25px;">
+<body class="p25">
     <nav class="navbar navbar-expand-md fixed-top bg-primary-subtle py-3" data-bs-theme="dark">
         <div class="container-fluid"><a class="navbar-brand d-flex align-items-center" href="index.html"><span class="bs-icon-sm bs-icon-rounded bs-icon-primary d-flex justify-content-center align-items-center me-2 bs-icon"><i class="fas fa-home"></i></span><span>Activity Settings Report for Moodle</span></a><button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navcol-5"><span class="visually-hidden">Toggle navigation</span><span class="navbar-toggler-icon"></span></button>
             <div class="collapse navbar-collapse" id="navcol-5">
@@ -24,9 +24,9 @@
                     <li class="nav-item"><a class="nav-link" href="example.html">Example</a></li>
                     <li class="nav-item"><a class="nav-link" href="faq.html">F.A.Q.</a></li>
                     <li class="nav-item text-start justify-content-center align-items-center align-content-center">
-                        <div class="nav-item dropdown"><a class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false" href="#">Reference table&nbsp;</a>
+                        <div class="nav-item dropdown"><a class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false" role="button" href="#">Reference table&nbsp;</a>
                             <div class="dropdown-menu"><a class="dropdown-item" href="assign.html">Assignment</a><a class="dropdown-item" href="forum.html">Forum</a><a class="dropdown-item" href="quiz.html">Quiz</a><a class="dropdown-item" href="scorm.html">SCORM</a>
-                                <div class="dropdown-divider"></div><a class="dropdown-item" href="coursemodule.html">Course Module</a><a class="dropdown-item" href="gradeitem.html">Grade Item</a><a class="dropdown-item" href="coursesection.html">Course Section</a>
+                                <div class="dropdown-divider"></div><a class="dropdown-item" href="coursemodule.html">Course Module</a><a class="dropdown-item" href="gradecategory.html">Gradebook Category</a><a class="dropdown-item" href="gradeitem.html">Grade Item</a><a class="dropdown-item" href="coursesection.html">Course Section</a>
                             </div>
                         </div>
                     </li>
@@ -35,11 +35,11 @@
         </div>
     </nav>
     <div class="container py-4 py-xl-5">
-        <div class="row mb-5" style="background: var(--bs-primary);">
-            <div class="col col-xl-4" style="text-align: center;"><img class="img-fluid" width="256" height="256" src="assets/img/logo_new_oval.png"></div>
+        <div class="row mb-5 primarybg">
+            <div class="col col-xl-4 centeredtext"><img class="img-fluid" width="256" height="256" src="assets/img/logo_new_oval.png"></div>
             <div class="col-md-8 col-xl-6 text-center align-self-center mx-auto">
                 <h2>Quiz Settings - Columns</h2>
-                <p style="color: var(--bs-warning);">Moodle Docs&nbsp;<a href="https://docs.moodle.org/en/Assignment_settings#Availability" target="_blank"> </a><a href="https://docs.moodle.org/en/Quiz_activity" target="_blank"><svg class="bi bi-box-arrow-up-right" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-warning);">
+                <p class="warningcolour">Moodle Docs&nbsp;<a href="https://docs.moodle.org/en/Assignment_settings#Availability" target="_blank"> </a><a href="https://docs.moodle.org/en/Quiz_activity" target="_blank"><svg class="bi bi-box-arrow-up-right warningcolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                             <path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5"></path>
                             <path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z"></path>
                         </svg></a></p>
@@ -47,7 +47,7 @@
         </div>
         <div class="row">
             <div class="col">
-                <div class="table-responsive" style="border-style: solid;border-color: var(--bs-secondary);">
+                <div class="table-responsive solidsecondborder">
                     <table class="table table-striped-columns table-hover table-bordered">
                         <thead>
                             <tr>
@@ -60,98 +60,98 @@
                         <tbody>
                             <tr>
                                 <td>1.a Quiz name<br>1.b Quiz name with link<span class="badge bg-dark">v1.3.0+</span>&nbsp;</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
-                                <td style="text-align: center;"><button class="btn btn-primary" type="button" data-bs-target="#modal-1" data-bs-toggle="modal">General</button></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
+                                <td class="centeredtext"><button class="btn btn-primary" type="button" data-bs-target="#modal-1" data-bs-toggle="modal">General</button></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>2. Open the quiz</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td class="text-center align-content-center" rowspan="5"><button class="btn btn-primary" type="button" data-bs-target="#modal-8" data-bs-toggle="modal">Timing</button></td>
                                 <td></td>
                             </tr>
                             <tr>
-                                <td><svg class="fs-1 text-danger" xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 24 24" width="1em" fill="currentColor">
+                                <td><svg class="fs-1 text-success" xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 24 24" width="1em" fill="currentColor">
                                         <path d="M0 0h24v24H0V0z" fill="none"></path>
                                         <path d="M9.12 14.47V9.53H8.09v2.88L6.03 9.53H5v4.94h1.03v-2.88l2.1 2.88zm4.12-3.9V9.53h-3.3v4.94h3.3v-1.03h-2.06v-.91h2.06v-1.04h-2.06v-.92zm.82-1.04v4.12c0 .45.37.82.82.82h3.29c.45 0 .82-.37.82-.82V9.53h-1.03v3.71h-.92v-2.89h-1.03v2.9h-.93V9.53h-1.02z"></path>
                                         <path d="M4 6h16v12H4z" opacity=".3"></path>
                                         <path d="M20 4H4c-1.11 0-1.99.89-1.99 2L2 18c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm0 14H4V6h16v12z"></path>
                                     </svg>&nbsp;Due date&nbsp;<span class="badge bg-info">5.3+</span>&nbsp;<span class="badge bg-dark">v1.3.1+</span></td>
-                                <td class="text-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
-                                <td>Quiz activities now have a due date, in addition to the existing open date and close date. The due date works the same way it already does in the Assignment activity.&nbsp;<a href="https://docs.moodle.org/en/Quiz_settings#Due_date_for_quiz_activity" target="_blank"><svg class="bi bi-box-arrow-up-right" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-primary);">
+                                <td class="text-center"><i class="fas fa-check-circle successcolour"></i></td>
+                                <td>Quiz activities now have a due date, in addition to the existing open date and close date. The due date works the same way it already does in the Assignment activity.&nbsp;<a href="https://docs.moodle.org/en/Quiz_settings#Due_date_for_quiz_activity" target="_blank"><svg class="bi bi-box-arrow-up-right primarycolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                             <path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5"></path>
                                             <path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z"></path>
                                         </svg></a></td>
                             </tr>
                             <tr>
                                 <td>3. Close the quiz</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>4. Time limit</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>5. When time expires&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>6. Submission grace period&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>7. Attempts allowed&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td class="text-center align-content-center" rowspan="4"><button class="btn btn-primary" type="button" data-bs-target="#modal-7" data-bs-toggle="modal">Grade &amp; Layout</button></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>8. Grading method&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>9. New page&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>10. Navigation method&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>11. Shuffle within questions&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td class="text-center align-content-center" rowspan="4"><button class="btn btn-primary" type="button" data-bs-target="#modal-6" data-bs-toggle="modal">Question behaviour</button></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>12. How questions behave&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>13. Allow redo within an attempt&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>14. Each attempt builds on the last&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>15. Review attempt&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-danger);">
+                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill dangercolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                         <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293z"></path>
                                     </svg></td>
                                 <td class="text-center align-content-center" rowspan="8"><button class="btn btn-primary" type="button" data-bs-target="#modal-5" data-bs-toggle="modal">Review options</button></td>
-                                <td class="align-content-center" rowspan="8"><svg class="bi bi-patch-exclamation-fll" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 16 16" fill="currentColor" style="color: var(--bs-success);">
+                                <td class="align-content-center" rowspan="8"><svg class="bi bi-patch-exclamation-fll successcolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 16 16" fill="currentColor">
                                         <path fill-rule="evenodd" d="M10.067.87a2.89 2.89 0 0 0-4.134 0l-.622.638-.89-.011a2.89 2.89 0 0 0-2.924 2.924l.01.89-.636.622a2.89 2.89 0 0 0 0 4.134l.637.622-.011.89a2.89 2.89 0 0 0 2.924 2.924l.89-.01.622.636a2.89 2.89 0 0 0 4.134 0l.622-.637.89.011a2.89 2.89 0 0 0 2.924-2.924l-.01-.89.636-.622a2.89 2.89 0 0 0 0-4.134l-.637-.622.011-.89a2.89 2.89 0 0 0-2.924-2.924l-.89.01-.622-.636zM8 4a.905.905 0 0 0-.9.995l.35 3.507a.553.553 0 0 0 1.1 0l.35-3.507A.905.905 0 0 0 8 4zm.002 6a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"></path>
                                     </svg>&nbsp;A semicolon separated list of the four possible stages where the corresponding information can be seen. For example:<br><br>
                                     <div class="alert alert-success" role="alert"><code>During the attempt; Immediately after the attempt; Later, while the quiz is still open; After the quiz is closed</code></div>
@@ -159,191 +159,213 @@
                             </tr>
                             <tr>
                                 <td>16. Whether correct&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-danger);">
+                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill dangercolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                         <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293z"></path>
                                     </svg></td>
                             </tr>
                             <tr>
                                 <td>17. Maximum marks&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-danger);">
+                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill dangercolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                         <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293z"></path>
                                     </svg></td>
                             </tr>
                             <tr>
                                 <td>18. Marks&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-danger);">
+                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill dangercolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                         <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293z"></path>
                                     </svg></td>
                             </tr>
                             <tr>
                                 <td>19. Specific feedback&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-danger);">
+                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill dangercolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                         <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293z"></path>
                                     </svg></td>
                             </tr>
                             <tr>
                                 <td>20. General feedback&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-danger);">
+                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill dangercolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                         <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293z"></path>
                                     </svg></td>
                             </tr>
                             <tr>
                                 <td>21. Right answer&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-danger);">
+                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill dangercolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                         <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293z"></path>
                                     </svg></td>
                             </tr>
                             <tr>
                                 <td>22. Overall feedback&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-danger);">
+                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill dangercolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                         <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293z"></path>
                                     </svg></td>
                             </tr>
                             <tr>
                                 <td>23. Show the user's picture&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td class="text-center align-content-center" rowspan="3"><button class="btn btn-primary" type="button" data-bs-target="#modal-4" data-bs-toggle="modal">Appearance</button></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>24. Decimal places in grades&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>25. Decimal places in marks for questions&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>26. Require the use of Safe Exam Browser&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td class="text-center align-content-center" rowspan="9"><button class="btn btn-primary" type="button" data-bs-target="#modal-3" data-bs-toggle="modal">Safe Exam Browser - part 1</button><br><br><button class="btn btn-primary" type="button" data-bs-target="#modal-2" data-bs-toggle="modal">Safe Exam Browser - part 2</button><br><br><button class="btn btn-primary" type="button" data-bs-target="#modal-10" data-bs-toggle="modal">Safe Exam Browser - part 3</button></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>27. Safe Exam Browser Config Yes/No fields&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-danger);">
+                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill dangercolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                         <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293z"></path>
                                     </svg></td>
-                                <td><svg class="bi bi-patch-exclamation-fll" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 16 16" fill="currentColor" style="color: var(--bs-success);">
+                                <td><svg class="bi bi-patch-exclamation-fll successcolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 16 16" fill="currentColor">
                                         <path fill-rule="evenodd" d="M10.067.87a2.89 2.89 0 0 0-4.134 0l-.622.638-.89-.011a2.89 2.89 0 0 0-2.924 2.924l.01.89-.636.622a2.89 2.89 0 0 0 0 4.134l.637.622-.011.89a2.89 2.89 0 0 0 2.924 2.924l.89-.01.622.636a2.89 2.89 0 0 0 4.134 0l.622-.637.89.011a2.89 2.89 0 0 0 2.924-2.924l-.01-.89.636-.622a2.89 2.89 0 0 0 0-4.134l-.637-.622.011-.89a2.89 2.89 0 0 0-2.924-2.924l-.89.01-.622-.636zM8 4a.905.905 0 0 0-.9.995l.35 3.507a.553.553 0 0 0 1.1 0l.35-3.507A.905.905 0 0 0 8 4zm.002 6a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"></path>
-                                    </svg>&nbsp;A list of enabled (yes) fields separated by semicolons. For example:<br><br>
-                                    <div class="alert alert-success" role="alert"><code>Show Safe Exam Browser download button; Ask user to confirm quitting; Enable quitting of SEB; Enable reload in exam; Show SEB task bar; Show reload button; Show time; Show keyboard layout</code></div>
+                                    </svg>&nbsp;A list of enabled (yes) fields separated by semicolons. For example:<br>
+                                    <div class="alert alert-success" role="alert"><code>Show Safe Exam Browser download button; Ask user to confirm quitting; Enable quitting of SEB; Enable reload in exam; Show SEB task bar; Show reload button; Show time; Show keyboard layout</code></div><svg class="fs-1 text-success" xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 24 24" width="1em" fill="currentColor">
+                                        <path d="M0 0h24v24H0V0z" fill="none"></path>
+                                        <path d="M9.12 14.47V9.53H8.09v2.88L6.03 9.53H5v4.94h1.03v-2.88l2.1 2.88zm4.12-3.9V9.53h-3.3v4.94h3.3v-1.03h-2.06v-.91h2.06v-1.04h-2.06v-.92zm.82-1.04v4.12c0 .45.37.82.82.82h3.29c.45 0 .82-.37.82-.82V9.53h-1.03v3.71h-.92v-2.89h-1.03v2.9h-.93V9.53h-1.02z"></path>
+                                        <path d="M4 6h16v12H4z" opacity=".3"></path>
+                                        <path d="M20 4H4c-1.11 0-1.99.89-1.99 2L2 18c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm0 14H4V6h16v12z"></path>
+                                    </svg>
+                                    <ul>
+                                        <li>Allow browser access to screen&nbsp;<span class="badge bg-info align-content-center">5.2+</span>&nbsp;<span class="badge bg-dark align-content-center">v1.4.0+</span></li>
+                                    </ul>
                                 </td>
                             </tr>
                             <tr>
                                 <td>28. Quit password&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-danger);">
+                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill dangercolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                         <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293z"></path>
                                     </svg></td>
                                 <td></td>
                             </tr>
+                            <tr></tr>
+                            <tr>
+                                <td><svg class="fs-1 text-success" xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 24 24" width="1em" fill="currentColor">
+                                        <path d="M0 0h24v24H0V0z" fill="none"></path>
+                                        <path d="M9.12 14.47V9.53H8.09v2.88L6.03 9.53H5v4.94h1.03v-2.88l2.1 2.88zm4.12-3.9V9.53h-3.3v4.94h3.3v-1.03h-2.06v-.91h2.06v-1.04h-2.06v-.92zm.82-1.04v4.12c0 .45.37.82.82.82h3.29c.45 0 .82-.37.82-.82V9.53h-1.03v3.71h-.92v-2.89h-1.03v2.9h-.93V9.53h-1.02z"></path>
+                                        <path d="M4 6h16v12H4z" opacity=".3"></path>
+                                        <path d="M20 4H4c-1.11 0-1.99.89-1.99 2L2 18c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm0 14H4V6h16v12z"></path>
+                                    </svg>Maximum allowed displays<br><span class="badge bg-info align-content-center">5.3+</span>&nbsp;<span class="badge bg-dark">v1.4.0+</span></td>
+                                <td class="text-center"><i class="fas fa-check-circle successcolour"></i></td>
+                                <td>Safe Exam Browser settings explained&nbsp;<a href="https://docs.moodle.org/en/Safe_Exam_Browser" target="_blank"><svg class="bi bi-box-arrow-up-right primarycolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
+                                            <path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5"></path>
+                                            <path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z"></path>
+                                        </svg></a></td>
+                            </tr>
                             <tr>
                                 <td>29. Exit Safe Exam Browser&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-danger);">
+                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill dangercolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                         <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293z"></path>
                                     </svg></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>30. Expressions allowed&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-danger);">
+                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill dangercolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                         <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293z"></path>
                                     </svg></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>31. Regex allowed&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-danger);">
+                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill dangercolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                         <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293z"></path>
                                     </svg></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>32. Expressions blocked&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-danger);">
+                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill dangercolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                         <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293z"></path>
                                     </svg></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>33. Regex blocked&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-danger);">
+                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill dangercolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                         <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293z"></path>
                                     </svg></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>34. Allowed browser exam keys&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-danger);">
+                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill dangercolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                         <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293z"></path>
                                     </svg></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>35. Require password&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td class="text-center align-content-center" rowspan="5"><button class="btn btn-primary" type="button" data-bs-target="#modal-9" data-bs-toggle="modal">Extra restrictions on attempts</button></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>36. Require network address&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-danger);">
+                                <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill dangercolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                         <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293z"></path>
                                     </svg></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>37. Enforced delay between 1st and 2nd attempts&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>38. Enforced delay between later attempts&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>39. Browser security&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td></td>
                             </tr>
                             <tr>
                                 <td>40. Minimum attempts&nbsp;&nbsp;</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td class="text-center align-content-center"><button class="btn btn-primary" type="button" data-bs-target="#modal-11" data-bs-toggle="modal">Completion conditions</button></td>
-                                <td><svg class="bi bi-patch-exclamation-fll" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 16 16" fill="currentColor" style="color: var(--bs-success);">
+                                <td><svg class="bi bi-patch-exclamation-fll successcolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 16 16" fill="currentColor">
                                         <path fill-rule="evenodd" d="M10.067.87a2.89 2.89 0 0 0-4.134 0l-.622.638-.89-.011a2.89 2.89 0 0 0-2.924 2.924l.01.89-.636.622a2.89 2.89 0 0 0 0 4.134l.637.622-.011.89a2.89 2.89 0 0 0 2.924 2.924l.89-.01.622.636a2.89 2.89 0 0 0 4.134 0l.622-.637.89.011a2.89 2.89 0 0 0 2.924-2.924l-.01-.89.636-.622a2.89 2.89 0 0 0 0-4.134l-.637-.622.011-.89a2.89 2.89 0 0 0-2.924-2.924l-.89.01-.622-.636zM8 4a.905.905 0 0 0-.9.995l.35 3.507a.553.553 0 0 0 1.1 0l.35-3.507A.905.905 0 0 0 8 4zm.002 6a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"></path>
                                     </svg>&nbsp;Activity specific completion conditions are always within the activity entity. Common conditions (i.e. 'Students must manually mark the activity as done' or 'View the activity') are under the Course Module Settings.</td>
                             </tr>
                             <tr>
                                 <td>41. Last modified</td>
-                                <td class="text-center align-items-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
-                                <td class="text-center align-items-center"><svg class="bi bi-eye-slash-fill" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-warning);">
+                                <td class="text-center align-items-center"><i class="fas fa-check-circle successcolour"></i></td>
+                                <td class="text-center align-items-center"><svg class="bi bi-eye-slash-fill warningcolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                         <path d="m10.79 12.912-1.614-1.615a3.5 3.5 0 0 1-4.474-4.474l-2.06-2.06C.938 6.278 0 8 0 8s3 5.5 8 5.5a7 7 0 0 0 2.79-.588M5.21 3.088A7 7 0 0 1 8 2.5c5 0 8 5.5 8 5.5s-.939 1.721-2.641 3.238l-2.062-2.062a3.5 3.5 0 0 0-4.474-4.474z"></path>
                                         <path d="M5.525 7.646a2.5 2.5 0 0 0 2.829 2.829zm4.95.708-2.829-2.83a2.5 2.5 0 0 1 2.829 2.829zm3.171 6-12-12 .708-.708 12 12z"></path>
                                     </svg></td>
                                 <td>Not available on the front end</td>
                             </tr>
                             <tr>
-                                <td>42. Allow quiz to be attempted offline using the mobile app&nbsp;<span class="badge bg-dark">v1.3.0+</span></td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td>Allow quiz to be attempted offline using the mobile app&nbsp;<span class="badge bg-dark">v1.3.0+</span></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td class="text-center align-content-center"><button class="btn btn-primary align-content-center" type="button" data-bs-target="#modal-12" data-bs-toggle="modal">Offline Attempt</button></td>
                                 <td class="align-content-center">If the Moodle app is enabled and used, quizzes can attempted offline. Only quizzes with deferred feedback (with or without CBM) can be attempted offline. </td>
                             </tr>
                             <tr>
-                                <td>43.Pre-create attempts applicable<span class="badge bg-dark align-content-center">v1.3.0+</span>&nbsp;</td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                                <td>Pre-create attempts applicable<span class="badge bg-dark align-content-center">v1.3.0+</span>&nbsp;</td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                                 <td class="align-content-center" rowspan="2"><button class="btn btn-primary" type="button" data-bs-target="#modal-13" data-bs-toggle="modal">Pre-create Attempts</button></td>
-                                <td rowspan="2">The feature needs to be enabled under&nbsp;<em>Site administration &gt; Plugins &gt; Quiz &gt; General settings</em>. It is set to No and Locked by default under the Default Quiz Setting.<br><a href="https://docs.moodle.org/en/Quiz_settings#Pre-create_quiz_attempts" target="_blank"><svg class="bi bi-box-arrow-up-right text-primary" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-warning);">
+                                <td rowspan="2">The feature needs to be enabled under&nbsp;<em>Site administration &gt; Plugins &gt; Quiz &gt; General settings</em>. It is set to No and Locked by default under the Default Quiz Setting.<br><a href="https://docs.moodle.org/en/Quiz_settings#Pre-create_quiz_attempts" target="_blank"><svg class="bi bi-box-arrow-up-right text-primary warningcolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                             <path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5"></path>
                                             <path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z"></path>
                                         </svg></a><br>The applicable column will show <em>Yes</em> if the feature is enabled on the site level and the quiz has an Open date enabled.<br>If the applicable columns is <em>No</em>, the 'Pre-create attempts' column is blank.<br>Both filters work only on Yes/No values.</td>
                             </tr>
                             <tr>
-                                <td>44. Pre-create attempts&nbsp;<span class="badge bg-info align-content-center">5.0+</span><span class="badge bg-dark align-content-center">v1.3.0+</span></td>
-                                <td class="text-center align-content-center"><i class="fas fa-check-circle align-content-center" style="color: var(--bs-success);"></i></td>
+                                <td>Pre-create attempts&nbsp;<span class="badge bg-info align-content-center">5.0+</span><span class="badge bg-dark align-content-center">v1.3.0+</span></td>
+                                <td class="text-center align-content-center"><i class="fas fa-check-circle align-content-center successcolour"></i></td>
                             </tr>
                         </tbody>
                     </table>

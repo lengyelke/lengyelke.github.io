@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 
-<body style="padding: 25px;">
+<body class="p25">
     <nav class="navbar navbar-expand-md fixed-top bg-primary-subtle py-3" data-bs-theme="dark">
         <div class="container-fluid"><a class="navbar-brand d-flex align-items-center" href="index.html"><span class="bs-icon-sm bs-icon-rounded bs-icon-primary d-flex justify-content-center align-items-center me-2 bs-icon"><i class="fas fa-home"></i></span><span>Activity Settings Report for Moodle</span></a><button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navcol-5"><span class="visually-hidden">Toggle navigation</span><span class="navbar-toggler-icon"></span></button>
             <div class="collapse navbar-collapse" id="navcol-5">
@@ -24,9 +24,9 @@
                     <li class="nav-item"><a class="nav-link" href="example.html">Example</a></li>
                     <li class="nav-item"><a class="nav-link" href="faq.html">F.A.Q.</a></li>
                     <li class="nav-item text-start justify-content-center align-items-center align-content-center">
-                        <div class="nav-item dropdown"><a class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false" href="#">Reference table&nbsp;</a>
+                        <div class="nav-item dropdown"><a class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false" role="button" href="#">Reference table&nbsp;</a>
                             <div class="dropdown-menu"><a class="dropdown-item" href="assign.html">Assignment</a><a class="dropdown-item" href="forum.html">Forum</a><a class="dropdown-item" href="quiz.html">Quiz</a><a class="dropdown-item" href="scorm.html">SCORM</a>
-                                <div class="dropdown-divider"></div><a class="dropdown-item" href="coursemodule.html">Course Module</a><a class="dropdown-item" href="gradeitem.html">Grade Item</a><a class="dropdown-item" href="coursesection.html">Course Section</a>
+                                <div class="dropdown-divider"></div><a class="dropdown-item" href="coursemodule.html">Course Module</a><a class="dropdown-item" href="gradecategory.html">Gradebook Category</a><a class="dropdown-item" href="gradeitem.html">Grade Item</a><a class="dropdown-item" href="coursesection.html">Course Section</a>
                             </div>
                         </div>
                     </li>
@@ -35,17 +35,17 @@
         </div>
     </nav>
     <div class="container py-4 py-xl-5">
-        <div class="row mb-5" style="background: var(--bs-primary);">
-            <div class="col col-xl-4" style="text-align: center;"><img class="img-fluid" width="256" height="256" src="assets/img/logo_new_oval.png"></div>
+        <div class="row mb-5 primarybg">
+            <div class="col col-xl-4 centeredtext"><img class="img-fluid" width="256" height="256" src="assets/img/logo_new_oval.png"></div>
             <div class="col-md-8 col-xl-6 text-center align-self-center mx-auto">
                 <h2>Grade Items Settings - Columns</h2>
-                <p style="color: var(--bs-warning);">Moodle Docs&nbsp;<a href="https://docs.moodle.org/en/Assignment_settings#Availability" target="_blank"> </a><a href="https://docs.moodle.org/en/Grade_items" target="_blank"><svg class="bi bi-box-arrow-up-right" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-warning);">
+                <p class="warningcolour">Moodle Docs&nbsp;<a href="https://docs.moodle.org/en/Assignment_settings#Availability" target="_blank"> </a><a href="https://docs.moodle.org/en/Grade_items" target="_blank"><svg class="bi bi-box-arrow-up-right warningcolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                             <path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5"></path>
                             <path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z"></path>
                         </svg></a></p>
             </div>
         </div>
-        <div class="table-responsive" style="border-style: solid;border-color: var(--bs-secondary);">
+        <div class="table-responsive solidsecondborder">
             <table class="table table-striped-columns table-hover table-bordered">
                 <thead>
                     <tr>
@@ -58,83 +58,168 @@
                 <tbody>
                     <tr>
                         <td>1. Item name&nbsp;&nbsp;</td>
-                        <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                        <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                         <td class="text-center align-content-center" rowspan="8"><button class="btn btn-primary" type="button" data-bs-target="#modal-1" data-bs-toggle="modal">Gradebook settings (Point)</button><br><br><button class="btn btn-primary" type="button" data-bs-target="#modal-4" data-bs-toggle="modal">Gradebook settings (Scale)</button><br><br><button class="btn btn-primary" type="button" data-bs-target="#modal-3" data-bs-toggle="modal">Activity settings - Grade (Point)</button><br><br><button class="btn btn-primary" type="button" data-bs-target="#modal-2" data-bs-toggle="modal">Activity settings - Grade (Scale)</button></td>
                         <td>Mostly the same as the name of the activity. If an activity can have 2 grades (i.e. Forum or Workshop) then there are 2 corresponding grade items in the Gradebook</td>
                     </tr>
                     <tr>
+                        <td>Item info</td>
+                        <td class="text-center"><i class="fas fa-check-circle successcolour"></i></td>
+                        <td><span class="badge bg-dark">v1.4.0+</span></td>
+                    </tr>
+                    <tr>
+                        <td>ID number</td>
+                        <td class="text-center"><i class="fas fa-check-circle successcolour"></i></td>
+                        <td><span class="badge bg-dark">v1.4.0+</span></td>
+                    </tr>
+                    <tr>
                         <td>2. Grade type&nbsp;&nbsp;</td>
-                        <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                        <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                         <td></td>
                     </tr>
                     <tr>
                         <td>3. Minimum grade&nbsp;&nbsp;</td>
-                        <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                        <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                         <td></td>
                     </tr>
                     <tr>
                         <td>4. Maximum grade&nbsp;&nbsp;</td>
-                        <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
-                        <td>Grade points&nbsp;<a href="https://docs.moodle.org/en/Grade_points" target="_blank" style="color: var(--bs-primary);"><svg class="bi bi-box-arrow-up-right" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-primary);">
+                        <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
+                        <td>Grade points&nbsp;<a href="https://docs.moodle.org/en/Grade_points" target="_blank" class="primarycolour"><svg class="bi bi-box-arrow-up-right primarycolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                     <path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5"></path>
                                     <path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z"></path>
                                 </svg></a></td>
                     </tr>
                     <tr>
                         <td>5. Grade to pass&nbsp;&nbsp;</td>
-                        <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
+                        <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
                         <td></td>
                     </tr>
                     <tr>
+                        <td>Multiplicator&nbsp;<span class="badge bg-dark">v1.4.0+</span></td>
+                        <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Offset&nbsp;<span class="badge bg-dark">v1.4.0+</span></td>
+                        <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Grade display type&nbsp;<span class="badge bg-dark">v1.4.0+</span></td>
+                        <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Overall decimal places&nbsp;<span class="badge bg-dark">v1.4.0+</span></td>
+                        <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>8. Scale&nbsp;&nbsp;</td>
+                        <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
+                        <td></td>
+                        <td>Scales&nbsp;<a href="https://docs.moodle.org/en/Scales" target="_blank" class="primarycolour"><svg class="bi bi-box-arrow-up-right primarycolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5"></path>
+                                    <path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z"></path>
+                                </svg></a></td>
+                    </tr>
+                    <tr>
                         <td>6. Hidden&nbsp;&nbsp;</td>
-                        <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-danger);">
+                        <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill dangercolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                 <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293z"></path>
                             </svg></td>
-                        <td>How can I hide grades?&nbsp;<a href="https://docs.moodle.org/en/Grades_FAQ#How_can_I_hide_entered_grades_until_a_specified_date?" target="_blank" style="color: var(--bs-primary);"><svg class="bi bi-box-arrow-up-right" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-primary);">
+                        <td></td>
+                        <td>How can I hide grades?&nbsp;<a href="https://docs.moodle.org/en/Grades_FAQ#How_can_I_hide_entered_grades_until_a_specified_date?" target="_blank" class="primarycolour"><svg class="bi bi-box-arrow-up-right primarycolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                     <path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5"></path>
                                     <path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z"></path>
                                 </svg></a></td>
                     </tr>
                     <tr>
                         <td>7. Locked&nbsp;&nbsp;</td>
-                        <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-danger);">
+                        <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill dangercolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                 <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293z"></path>
                             </svg></td>
-                        <td>How can I lock grades?&nbsp;<a href="https://docs.moodle.org/en/Grade_locking" target="_blank" style="color: var(--bs-primary);"><svg class="bi bi-box-arrow-up-right" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-primary);">
+                        <td></td>
+                        <td>How can I lock grades?&nbsp;<a href="https://docs.moodle.org/en/Grade_locking" target="_blank" class="primarycolour"><svg class="bi bi-box-arrow-up-right primarycolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                     <path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5"></path>
                                     <path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z"></path>
                                 </svg></a></td>
                     </tr>
                     <tr>
-                        <td>8. Scale&nbsp;&nbsp;</td>
-                        <td class="text-center align-content-center"><svg class="bi bi-x-circle-fill" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-danger);">
-                                <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293z"></path>
-                            </svg></td>
-                        <td>Scales&nbsp;<a href="https://docs.moodle.org/en/Scales" target="_blank" style="color: var(--bs-primary);"><svg class="bi bi-box-arrow-up-right" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-primary);">
-                                    <path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5"></path>
-                                    <path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z"></path>
-                                </svg></a></td>
+                        <td>Weight&nbsp;<span class="badge bg-dark">v1.4.0+</span></td>
+                        <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
+                        <td></td>
+                        <td></td>
                     </tr>
                     <tr>
-                        <td>9. Last modified&nbsp;&nbsp;</td>
-                        <td class="text-center align-content-center"><i class="fas fa-check-circle" style="color: var(--bs-success);"></i></td>
-                        <td class="text-center align-content-center"><svg class="bi bi-eye-slash-fill" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-warning);">
+                        <td>Weight adjusted&nbsp;<span class="badge bg-dark">v1.4.0+</span></td>
+                        <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Extra credit&nbsp;&nbsp;<span class="badge bg-dark">v1.4.0+</span></td>
+                        <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Sort ordert&nbsp;&nbsp;<span class="badge bg-dark">v1.4.0+</span></td>
+                        <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
+                        <td class="text-center"><svg class="bi bi-eye-slash-fill warningcolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
                                 <path d="m10.79 12.912-1.614-1.615a3.5 3.5 0 0 1-4.474-4.474l-2.06-2.06C.938 6.278 0 8 0 8s3 5.5 8 5.5a7 7 0 0 0 2.79-.588M5.21 3.088A7 7 0 0 1 8 2.5c5 0 8 5.5 8 5.5s-.939 1.721-2.641 3.238l-2.062-2.062a3.5 3.5 0 0 0-4.474-4.474z"></path>
                                 <path d="M5.525 7.646a2.5 2.5 0 0 0 2.829 2.829zm4.95.708-2.829-2.83a2.5 2.5 0 0 1 2.829 2.829zm3.171 6-12-12 .708-.708 12 12z"></path>
                             </svg></td>
                         <td>Not available on the front end</td>
                     </tr>
                     <tr>
-                        <td>10. Gradebook Category Path&nbsp;<span class="badge bg-dark">v1.3.0+</span></td>
-                        <td class="text-center align-content-center" rowspan="3"><i class="fas fa-check-circle text-center align-content-center" style="color: var(--bs-success);"></i></td>
+                        <td>9. Last modified&nbsp;&nbsp;</td>
+                        <td class="text-center align-content-center"><i class="fas fa-check-circle successcolour"></i></td>
+                        <td class="text-center align-content-center"><svg class="bi bi-eye-slash-fill warningcolour" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
+                                <path d="m10.79 12.912-1.614-1.615a3.5 3.5 0 0 1-4.474-4.474l-2.06-2.06C.938 6.278 0 8 0 8s3 5.5 8 5.5a7 7 0 0 0 2.79-.588M5.21 3.088A7 7 0 0 1 8 2.5c5 0 8 5.5 8 5.5s-.939 1.721-2.641 3.238l-2.062-2.062a3.5 3.5 0 0 0-4.474-4.474z"></path>
+                                <path d="M5.525 7.646a2.5 2.5 0 0 0 2.829 2.829zm4.95.708-2.829-2.83a2.5 2.5 0 0 1 2.829 2.829zm3.171 6-12-12 .708-.708 12 12z"></path>
+                            </svg></td>
+                        <td>Not available on the front end</td>
+                    </tr>
+                    <tr>
+                        <td><svg class="fs-1 text-danger" xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 24 24" width="1em" fill="currentColor">
+                                <path d="M0 0h24v24H0z" fill="none"></path>
+                                <path d="M0 0h24v24H0V0z" fill="none"></path>
+                                <path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zm2.46-7.12l1.41-1.41L12 12.59l2.12-2.12 1.41 1.41L13.41 14l2.12 2.12-1.41 1.41L12 15.41l-2.12 2.12-1.41-1.41L10.59 14l-2.13-2.12zM15.5 4l-1-1h-5l-1 1H5v2h14V4z"></path>
+                            </svg><br>10. Gradebook Category Path<br>&nbsp;<span class="badge bg-dark">v1.3.0 ... v1.3.1</span><span class="badge bg-danger"><span style="text-decoration: line-through;">v1.4.0+</span></span></td>
+                        <td class="text-center align-content-center" rowspan="3"><i class="fas fa-check-circle text-center align-content-center successcolour"></i></td>
                         <td class="text-center align-content-center" rowspan="3"><button class="btn btn-primary" type="button" data-bs-target="#modal-6" data-bs-toggle="modal">Gradebook Layout</button><br><br><button class="btn btn-primary" type="button" data-bs-target="#modal-5" data-bs-toggle="modal">Corresponding report</button></td>
-                        <td rowspan="3">The latest <span class="badge bg-dark">v1.3.0</span>&nbsp;release introduces advanced gradebook reporting capabilities, including <strong>Grade Category Path</strong>, <strong>Top Category Name</strong>, and <strong>Category Depth</strong> columns with dedicated filters. <br>Whether you're reviewing course design, auditing assessment structures, or locating activities within large gradebook hierarchies, these new fields provide greater visibility into how grade items are organised and aggregated throughout the gradebook.</td>
+                        <td rowspan="3">The latest <span class="badge bg-dark">v1.3.0</span>&nbsp;release introduced advanced gradebook reporting capabilities, including <strong>Grade Category Path</strong>, <strong>Top Category Name</strong>, and <strong>Category Depth</strong> columns with dedicated filters. <br>Whether you're reviewing course design, auditing assessment structures, or locating activities within large gradebook hierarchies, these new fields provide greater visibility into how grade items are organised and aggregated throughout the gradebook.<br><br><svg class="fs-1 text-danger" xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 24 24" width="1em" fill="currentColor">
+                                <path d="M0 0h24v24H0z" fill="none"></path>
+                                <path d="M0 0h24v24H0V0z" fill="none"></path>
+                                <path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zm2.46-7.12l1.41-1.41L12 12.59l2.12-2.12 1.41 1.41L13.41 14l2.12 2.12-1.41 1.41L12 15.41l-2.12 2.12-1.41-1.41L10.59 14l-2.13-2.12zM15.5 4l-1-1h-5l-1 1H5v2h14V4z"></path>
+                            </svg>To improve performance and support more advanced Gradebook reporting, most of the <strong>Gradebook Category Settings</strong> are now available via a&nbsp;<svg class="fs-1 text-success" xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 24 24" width="1em" fill="currentColor">
+                                <path d="M0 0h24v24H0V0z" fill="none"></path>
+                                <path d="M9.12 14.47V9.53H8.09v2.88L6.03 9.53H5v4.94h1.03v-2.88l2.1 2.88zm4.12-3.9V9.53h-3.3v4.94h3.3v-1.03h-2.06v-.91h2.06v-1.04h-2.06v-.92zm.82-1.04v4.12c0 .45.37.82.82.82h3.29c.45 0 .82-.37.82-.82V9.53h-1.03v3.71h-.92v-2.89h-1.03v2.9h-.93V9.53h-1.02z"></path>
+                                <path d="M4 6h16v12H4z" opacity=".3"></path>
+                                <path d="M20 4H4c-1.11 0-1.99.89-1.99 2L2 18c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm0 14H4V6h16v12z"></path>
+                            </svg> dedicated entity.&nbsp;<a href="gradecategory.html"><svg class="bi bi-box-arrow-up-right" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5"></path>
+                                    <path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z"></path>
+                                </svg></a> These three columns are <strong><span style="background-color: rgb(255, 255, 255);">removed</span></strong> from&nbsp;<span class="badge bg-dark">v1.4.0+</span><br>Sorry for any inconvenience.</td>
                     </tr>
                     <tr>
-                        <td>11.&nbsp;Gradebook Category Depth&nbsp;<span class="badge bg-dark">v1.3.0+</span></td>
+                        <td><svg class="fs-1 text-danger" xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 24 24" width="1em" fill="currentColor">
+                                <path d="M0 0h24v24H0z" fill="none"></path>
+                                <path d="M0 0h24v24H0V0z" fill="none"></path>
+                                <path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zm2.46-7.12l1.41-1.41L12 12.59l2.12-2.12 1.41 1.41L13.41 14l2.12 2.12-1.41 1.41L12 15.41l-2.12 2.12-1.41-1.41L10.59 14l-2.13-2.12zM15.5 4l-1-1h-5l-1 1H5v2h14V4z"></path>
+                            </svg><br>11.&nbsp;Gradebook Category Depth<br>&nbsp;<span class="badge bg-dark">v1.3.0 ... v1.3.1</span><span class="badge bg-danger"><span style="text-decoration: line-through;">v1.4.0+</span></span></td>
                     </tr>
                     <tr>
-                        <td>12. Top Subcategory Name&nbsp;<span class="badge bg-dark">v1.3.0+</span></td>
+                        <td><svg class="fs-1 text-danger" xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 24 24" width="1em" fill="currentColor">
+                                <path d="M0 0h24v24H0z" fill="none"></path>
+                                <path d="M0 0h24v24H0V0z" fill="none"></path>
+                                <path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zm2.46-7.12l1.41-1.41L12 12.59l2.12-2.12 1.41 1.41L13.41 14l2.12 2.12-1.41 1.41L12 15.41l-2.12 2.12-1.41-1.41L10.59 14l-2.13-2.12zM15.5 4l-1-1h-5l-1 1H5v2h14V4z"></path>
+                            </svg><br>12. Top Subcategory Name&nbsp;<span class="badge bg-dark">v1.3.0 ... v1.3.1</span><span class="badge bg-danger"><span style="text-decoration: line-through;">v1.4.0+</span></span></td>
                     </tr>
                 </tbody>
             </table>
